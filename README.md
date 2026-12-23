@@ -68,3 +68,28 @@ winner, Zinnovatio 4.0 @ Chandigarh University (team Grexars, NagarTrace)
 </picture>
 
 </div>
+
+### tech stack
+
+<table align="center">
+  <tr>
+    <td><strong>Languages</strong></td>
+    <td><img src="https://skillicons.dev/icons?i=js,ts,py,c,cpp,dart" alt="JavaScript, TypeScript, Python, C, C++, Dart"></td>
+  </tr>
+  <tr>
+    <td><strong>Frontend</strong></td>
+    <td><img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap,angular" alt="HTML, CSS, React, Next.js, Tailwind CSS, Bootstrap, Angular"></td>
+  </tr>
+  <tr>
+    <td><strong>Backend</strong></td>
+    <td><img src="https://skillicons.dev/icons?i=nodejs,express,firebase" alt="Node.js, Express, Firebase"></td>
+  </tr>
+  <tr>
+    <td><strong>Databases</strong></td>
+    <td><img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql" alt="MongoDB, PostgreSQL, MySQL"></td>
+  </tr>
+  <tr>
+    <td><strong>Infra &amp; Tools</strong></td>
+    <td><img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,npm" alt="Git, GitHub, VS Code, Vercel, npm"></td>
+  </tr>
+</table>
